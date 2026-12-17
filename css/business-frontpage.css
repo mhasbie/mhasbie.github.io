@@ -6,3 +6,7 @@
 body {
   padding-top: 56px;
 }
+
+a.no-underline {
+  text-decoration: none;
+}
