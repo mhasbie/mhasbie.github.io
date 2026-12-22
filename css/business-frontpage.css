@@ -130,7 +130,7 @@ a.no-underline {
 
 .glossy-pill:hover::after {
   transform: translateX(280%) skewX(-25deg);
-  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 1.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* Color-Tinted Variants */
